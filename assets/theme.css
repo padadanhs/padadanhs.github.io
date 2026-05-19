@@ -713,3 +713,63 @@ h2{font-size:clamp(1.25rem, 1.6vw, 1.6rem)}
    .research-gallery img { height:260px; }
    and .homepage-feature__media img { height:clamp(240px, 30vw, 360px); }
 */
+
+/* -------------------- Reports page mobile overflow fix --------------------
+   Added to keep /reports/ inside the screen while allowing only the tables
+   to scroll horizontally when needed.
+*/
+main.wrap{
+  width:100%;
+  min-width:0;
+  overflow-x:clip;
+}
+.grid,
+.grid > *,
+.card,
+.feature-card,
+.award-grid,
+.kpi-grid,
+.research-gallery,
+.report-graphs,
+.chart-card{
+  min-width:0;
+}
+.table-scroll{
+  width:100%;
+  max-width:100%;
+  overflow-x:auto;
+  -webkit-overflow-scrolling:touch;
+}
+.report-table{
+  width:max-content;
+  min-width:100%;
+  max-width:none;
+}
+.chart-card img,
+.research-gallery img,
+.homepage-feature__media img{
+  max-width:100%;
+}
+@media (max-width:760px){
+  .report-table{
+    min-width:560px;
+  }
+  .report-table th,
+  .report-table td{
+    padding:8px 9px;
+    font-size:.88rem;
+  }
+}
+@media (max-width:480px){
+  main.wrap{
+    padding-left:12px;
+    padding-right:12px;
+  }
+  .section-sub{
+    display:block;
+    border-radius:14px;
+  }
+  .report-table{
+    min-width:520px;
+  }
+}
