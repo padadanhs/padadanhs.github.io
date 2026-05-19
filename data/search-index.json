@@ -102,7 +102,7 @@
     "excerpt": "Official memoranda and announcements for students, parents, and staff."
   },
   {
-    "title": "Reports & Calendar",
+    "title": "Reports, Calendar, and Assessment Summary",
     "url": "/reports/",
     "keywords": [
       "reports",
@@ -110,9 +110,15 @@
       "calendar",
       "forms",
       "documents",
-      "school calendar"
+      "school calendar",
+      "literacy",
+      "numeracy",
+      "assessment summary",
+      "research congress",
+      "action research",
+      "awards"
     ],
-    "excerpt": "Downloads, calendar items, and key school reports."
+    "excerpt": "Downloads, calendar items, SHS literacy and numeracy assessment summary, and Division Action Research Congress highlights."
   },
   {
     "title": "Enrollment Guide (Admissions)",
@@ -177,5 +183,35 @@
       "app"
     ],
     "excerpt": "Transparency and governance information and posted documents."
+  },
+  {
+    "title": "Division Action Research Congress 2026",
+    "url": "/reports/#research-congress",
+    "keywords": [
+      "research congress",
+      "action research",
+      "awards",
+      "oral presenter",
+      "slide presentation",
+      "poster display",
+      "outstanding research paper",
+      "research incentive"
+    ],
+    "excerpt": "PNHS teacher-researcher awards and photos from the Division Action Research Congress 2026."
+  },
+  {
+    "title": "SHS Literacy and Numeracy Assessment Summary",
+    "url": "/reports/#assessment-summary",
+    "keywords": [
+      "literacy",
+      "numeracy",
+      "key stage 4",
+      "assessment",
+      "proficiency",
+      "domain pass rates",
+      "graphs",
+      "reports"
+    ],
+    "excerpt": "School-level summary graphs and tables for Senior High School literacy and numeracy results."
   }
 ]

@@ -3,6 +3,7 @@
     "url": "/",
     "title": "Padada National High School",
     "headings": [
+      "Research Achievement",
       "Explore PNHS",
       "Programs & Accomplishments",
       "Issuances",
@@ -73,8 +74,12 @@
   },
   {
     "url": "/reports/",
-    "title": "Reports & Calendar",
+    "title": "Reports, Calendar, and Assessment Summary",
     "headings": [
+      "Division Action Research Congress 2026 Highlights",
+      "Senior High School Literacy and Numeracy Summary",
+      "Literacy summary table",
+      "Numeracy summary table",
       "Downloads",
       "School Calendar"
     ]

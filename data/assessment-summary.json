@@ -1,0 +1,84 @@
+{
+  "school": "Padada National High School",
+  "school_id": 316002,
+  "literacy": {
+    "Filipino": {
+      "assessed": 288,
+      "independent": 65,
+      "instructional": 184,
+      "frustration": 39,
+      "domains": {
+        "Literal": 20,
+        "Inference and Interpretation": 18,
+        "Knowledge Construction": 19
+      },
+      "rates": {
+        "independent": 0.22569444444444445,
+        "instructional": 0.6388888888888888,
+        "frustration": 0.13541666666666666
+      },
+      "domain_rates": {
+        "Literal": 0.06944444444444445,
+        "Inference and Interpretation": 0.0625,
+        "Knowledge Construction": 0.06597222222222222
+      }
+    },
+    "English": {
+      "assessed": 288,
+      "independent": 59,
+      "instructional": 188,
+      "frustration": 41,
+      "domains": {
+        "Literal": 115,
+        "Inference and Interpretation": 47,
+        "Knowledge Construction": 45
+      },
+      "rates": {
+        "independent": 0.2048611111111111,
+        "instructional": 0.6527777777777778,
+        "frustration": 0.1423611111111111
+      },
+      "domain_rates": {
+        "Literal": 0.3993055555555556,
+        "Inference and Interpretation": 0.16319444444444445,
+        "Knowledge Construction": 0.15625
+      }
+    }
+  },
+  "numeracy": {
+    "enrolled": 288,
+    "assessed": 216,
+    "proficiency": {
+      "Emerging, Not Proficient": 19,
+      "Emerging, Low Proficient": 45,
+      "Developing, Nearly Proficient": 59,
+      "Transitioning, Proficient": 55,
+      "At Grade Level, Highly Proficient": 38
+    },
+    "content_domains": {
+      "Numbers and Algebra": 123,
+      "Measurement and Geometry": 108,
+      "Data and Probability": 124
+    },
+    "cognitive_domains": {
+      "Knowing": 137,
+      "Interpreting": 118,
+      "Applying": 105,
+      "Reasoning": 102
+    },
+    "sex": {
+      "Male": {
+        "enrolled": 161,
+        "assessed": 107
+      },
+      "Female": {
+        "enrolled": 127,
+        "assessed": 109
+      }
+    },
+    "coverage": 0.75,
+    "proficient_or_higher": 0.4305555555555556,
+    "near_proficient_or_higher": 0.7037037037037037
+  },
+  "notes": "Generated from uploaded SHS Literacy and Numeracy Key Stage 4 School Summary workbooks."
+}
