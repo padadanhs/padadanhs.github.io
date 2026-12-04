@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://padadanhs.github.io/sitemap.xml
+Sitemap: https://padadanhs.github.io/tanglaw/sitemap.xml
